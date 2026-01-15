@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>Zoho People - HR Software Solutions | AGSuite Technologies</title>
+
+   
+
+   
+
+    <!-- Favicon and Apple Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="shortcut icon" href="../zoho page/src/assets/favicon.webp" type="image/webp">
+    <link rel="apple-touch-icon" sizes="57x57" href="../zoho page/src/assets/apple-icon-57x57.webp">
+    <link rel="apple-touch-icon" sizes="60x60" href="../zoho page/src/assets/apple-icon-60x60.webp">
+    <link rel="apple-touch-icon" sizes="72x72" href="../zoho page/src/assets/apple-icon-72x72.webp">
+    <link rel="apple-touch-icon" sizes="76x76" href="../zoho page/src/assets/apple-icon-76x76.webp">
+    <link rel="apple-touch-icon" sizes="114x114" href="../zoho page/src/assets/apple-icon-114x114.webp">
+    <link rel="apple-touch-icon" sizes="120x120" href="../zoho page/src/assets/apple-icon-120x120.webp">
+    <link rel="apple-touch-icon" sizes="144x144" href="../zoho page/src/assets/apple-icon-144x144.webp">
+    <link rel="apple-touch-icon" sizes="152x152" href="../zoho page/src/assets/apple-icon-152x152.webp">
+    <link rel="icon" type="image/webp" sizes="32x32" href="../zoho page/src/assets/favicon-32x32.webp">
+    <link rel="icon" type="image/webp" sizes="16x16" href="../zoho page/src/assets/favicon-16x16.webp">
+    <link href="../zoho page/src/assets/favicon_icon.webp" rel="icon">
+    <link href="../zoho page/src/assets/apple-touch-icon.webp" rel="apple-touch-icon">
+
+    <!-- Google Tag Manager -->
+  
+    <!-- End Google Tag Manager -->
+
+    <!-- Google Ads gtag -->
+  
+
+    <!-- GTM Input Names Tracking (optional - ensure IDs match real form fields) -->
+    <script>
+      function normalizeAndHash(value) {
+        return value.trim().toLowerCase(); // Replace with actual hashing if needed
+      }
+
+      window.addEventListener('DOMContentLoaded', () => {
+        const email = normalizeAndHash(document.getElementById("email")?.value || '');
+        const phone = normalizeAndHash(document.getElementById("phone")?.value || '');
+        const firstName = normalizeAndHash(document.getElementById("name")?.value || '');
+        const companyname = normalizeAndHash(document.getElementById("companyname")?.value || '');
+        const designation = normalizeAndHash(document.getElementById("designation")?.value || '');
+        const comments = normalizeAndHash(document.getElementById("comments")?.value || '');
+
+        gtag('set', 'user_data', {
+          "sha256_email_address": email,
+          "sha256_phone_number": phone,
+          "address": {
+            "address.sha256_first_name": firstName,
+            "companyname": companyname,
+            "designation": designation,
+            "comments": comments
+          }
+        });
+      });
+    </script>
+  </head>
+
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+  
+    <!-- End Google Tag Manager (noscript) -->
+
+   
+    <div id="root"></div>
+    <script type="module" src="src/main.jsx"></script>
+  </body>
+</html>
